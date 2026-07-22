@@ -1,0 +1,25 @@
+{
+  "name": "animated-bars-poc",
+  "version": "0.1.0",
+  "description": "POC: Remotion bar chart race animation (horizontal bars, sorted, 20 items x 20 datasets)",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "studio:synthetic": "node scripts/load-data.mjs --synthetic && remotion studio src/index.ts",
+    "build": "node scripts/build.mjs",
+    "build:synthetic": "node scripts/build.mjs --synthetic",
+    "build:preview": "node scripts/build.mjs ./data.xlsx out/bar-chart-preview.mp4",
+    "upgrade": "remotion upgrade"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.290",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "remotion": "4.0.290"
+  },
+  "devDependencies": {
+    "@types/react": "19.0.0",
+    "typescript": "5.7.3",
+    "xlsx": "^0.18.5"
+  }
+}

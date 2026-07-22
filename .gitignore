@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+
+# Build artifacts
+out/
+dist/
+build/
+*.mp4
+*.mp3
+*.wav
+*.webm
+
+# Remotion cache
+.remotion/
+.cache/
+
+# Generated data file from the loader — regenerable from the source file.
+/src/data/loaded.json
+
+# Source data files — keep the data/ folder but ignore its contents.
+/data/*
+!/data/.gitkeep
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Env files
+.env
+.env.local
+.env.*.local
